@@ -25,34 +25,6 @@ Currently exploring Python, Machine Learning, LLMs, and AI Engineering.
   <img src="https://www.gitskins.com/api/section/stack?username=mrdivaaa&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F190585590%3Fu%3Dc1615d81c241696e52c7053acd7fea1aaf0f59ff%26v%3D4" alt="mrdivaaa stack visual" />
 </p>
 
-## Projects in progress
-
-<details>
-<summary><b>ProjectSonder</b> · ShaderLab</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/mrdivaaa/ProjectSonder)
-</details>
-
-<details>
-<summary><b>Finsim</b> · open source</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/mrdivaaa/Finsim)
-</details>
-
-<details>
-<summary><b>3D-shooter-python</b> · Python</summary>
-
-A basic 3D FPS game made with the Ursina engine in Python. No textures. Just vibes, cubes, and chaos.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/mrdivaaa/3D-shooter-python)
-</details>
 
 ## Progress so far
 
